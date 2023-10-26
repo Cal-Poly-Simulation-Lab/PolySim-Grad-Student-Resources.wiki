@@ -38,7 +38,7 @@ TBC
 
 A basic outline of a good thesis contains three parts.  The first part is the combination of your introduction and literature review.  The second part contains the approach, methodology, results, and analysis, of your project.  Finally, end with a third section with a conclusion and discussion of future work.  All three parts typically result in 5-6 chapters depending on how you decide to organize your content.
 
-* Introduction/Lit review
+## Introduction/Lit review
 
 The introduction should start with a "soft" introduction and background to your thesis project.  You want to pull the reader in and ground the project in the broader context.  But, don't get cute.  The reader will have some technical background; keep this in mind.  The important part of the intro/lit review section, is that the reader should have an understanding of YOUR thesis project within a few pages of the introduction.  This does not mean you should state your thesis in all it's technical glory, but instead, make sure your reader is motivated to read the rest of the thesis because the know where everything is going.  An introduction can be anywhere from 5-10 pages.
 
@@ -46,15 +46,15 @@ The literature review comes next.  In this chapter, you want to draw your reader
 
 The rest of your lit review chapter should then focus on descripting the rest of your thesis.  Provide the reader with a description or map of the rest of the document.  What will the reader be reading? The lit review chapter can be anywhere from 10-20 pages.
 
-* Middle Section
+## Middle Section
 
 The middle section of your thesis is should be a standard approach, methodology, results, and analysis set of chapters.  Your chapters don't have to fall directly into this template and I encourage you to name you chapters with more relevant titles, but the basic idea is to tell the reader, what you are going to do, how your are going to do it, what results you found, and what the results mean in the context of you project.  This section will vary significantly by project and can be anywhere from 30-50 pages.  Also, this section will most likely contain many equations and figures.  Finally, when it comes to derivations, focus on your own work.  In other words, there is no reason to provide a detailed derivation of something that is contained in textbook or some other reference.  But, if you derived some new (or slightly different) set of equations or results, you should present them in these sections.
 
-* Wrap it all up
+## Wrap it all up
 
 Finally, to finalize the thesis, you want to provide the reader with a standard conclusion.  A conclusion should summarize the project, methodology, results, and analysis.  Think of it as, "I said I was going to do this, that is what I did, thank you."  In addition, you want to include a section on future work.  You are writing this section for the next person that comes along to advance the work you did as part of your thesis project.  Discuss issues you came across that deserve further attention.  Where there new problems you discovered that someone else could take on as a new thesis project?  The conclusion and future work chapter is typically 5-10 pages.
 
-* Other stuff
+## Other stuff
 
 Don't forget to include any appendices (detailed derivations, tables, etc.) and a list of your references.  Also, you want to open your thesis with a solid, SELF CONTAINED, abstract.  The abstract should not reference the thesis or any other document.  It should provide the reader with an overview of the project, and the significant findings or results.
 
