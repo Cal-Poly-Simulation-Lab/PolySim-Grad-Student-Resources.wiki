@@ -67,7 +67,8 @@ Don't forget to include any appendices (detailed derivations, tables, etc.) and 
 * Bibliography
 * Appendices
 
-* A good example:  [CubeSat Astronomy Mission Modeling Using the Horizon Simulation Framework](http://digitalcommons.calpoly.edu/theses/2067)
+*A few good examples:*
+* [CubeSat Astronomy Mission Modeling Using the Horizon Simulation Framework](http://digitalcommons.calpoly.edu/theses/2067)
 by Alex Johnson, Cal Poly 2019
 
 # Task Four: The Thesis Defense
