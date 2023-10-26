@@ -34,7 +34,7 @@ TBC
 
 # Task Three: The Thesis Write-up
 
-* Thesis Outline Fundamentals
+## Thesis Outline Fundamentals
 
 A basic outline of a good thesis contains three parts.  The first part is the combination of your introduction and literature review.  The second part contains the approach, methodology, results, and analysis, of your project.  Finally, end with a third section with a conclusion and discussion of future work.  All three parts typically result in 5-6 chapters depending on how you decide to organize your content.
 
