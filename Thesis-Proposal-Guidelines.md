@@ -28,6 +28,7 @@ List relevant references (mostly from your literature review).
 
 You don't have to include all the topics as slide titles; you can be creative and/or customize your slide titles to fit you proposal.  Here are a few examples from prior successful proposals:
 * [Plantenga_Thesis_Proposal.pdf](https://github.com/Cal-Poly-Simulation-Lab/PolySim-Grad-Student-Resources/files/13173215/Plantenga_Thesis_Proposal.pdf)
+* [CP simple template 16x9_brand fonts.pptx](https://github.com/Cal-Poly-Simulation-Lab/PolySim-Grad-Student-Resources/files/13221921/CP.simple.template.16x9_brand.fonts.pptx)
 
 # Task Two: The Thesis Seminar
 TBC
